@@ -7,13 +7,13 @@ To get started, make sure you have the following products:
 * A cable connecting the phone to the computer
 ***
 
-Now follow these steps:
+follow these steps:
 1. Download the app at the following link - [here](https://play.google.com/store/apps/details?id=com.loxai.trinus.test)
 2. Download to your computer the software from the following link - [here](https://www.trinusvirtualreality.com/)
 3. Connect the phone to the computer using the cable
 4. Click start both: from the software on your computer and through the app
 
-Now you should see on the phone what is on your computer screen
+   Now you should see on the phone what is on your computer screen
 
 5. Insert the phone into the VR, And put the vr on your head
 

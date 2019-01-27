@@ -22,7 +22,7 @@ Hallel's Role:
 * Synchronize the simulation with the steering wheel and the pedals
 ***
 
-# Product review summary
+## Product review summary
 Right now we have:
 * virtual city
 * Counter traffic: with random selection,  at intersection, in which direction to turn

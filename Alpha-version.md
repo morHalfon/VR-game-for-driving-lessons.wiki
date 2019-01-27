@@ -20,3 +20,12 @@ Hallel's Role:
 * Vehicle movement of the user,
   and choosing a interior design for a vehicle
 * Synchronize the simulation with the steering wheel and the pedals
+***
+
+# Product review summary
+Right now we have:
+* virtual city
+* Counter traffic: with random selection,  at intersection, in which direction to turn
+* Synchronizing the computer to virtual reality glasses
+* Vehicle movement of the user,
+  and choosing a interior design for a vehicle

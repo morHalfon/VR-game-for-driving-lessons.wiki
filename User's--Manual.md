@@ -8,14 +8,14 @@ To get started, make sure you have the following products:
 ***
 
 follow these steps:
-1. Download the app at the following link - [here](https://play.google.com/store/apps/details?id=com.loxai.trinus.test)
-2. Download to your computer the software from the following link - [here](https://www.trinusvirtualreality.com/)
+1. Download TrinusVR app to your cellphone at the following link - [here](https://play.google.com/store/apps/details?id=com.loxai.trinus.test)
+2. Download to your computer the TrinusVR software from the following link - [here](https://www.trinusvirtualreality.com/)
 3. Connect the phone to the computer using the cable
-4. Click start both: from the software on your computer and through the app
+4. Click start both: from the software on your computer and on the app
 
    Now you should see on the phone what is on your computer screen
 
-5. Insert the phone into the VR, And put the vr on your head
+5. Insert the phone into the VR headset, And put the VR headset on your head
 
 
 Now you can start the simulation

@@ -4,7 +4,7 @@ This is a computer game that the user can control with wheel and pedals. To give
 
 ### Features:
 * The user's car will be from the driver's point of view.
-* The environment will be a city with crossroads, stop-lights, squares, other cars and pedestrians. 
+* The environment will be a city with intersections, stop-lights, squares, other cars and pedestrians. 
 * Broadcast from the computer to the cellphone will be with TrinusVR application.
 * Live feedback for the user about his driving.
 * Feedback for the user after each session.

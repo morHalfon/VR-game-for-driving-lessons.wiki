@@ -1,31 +1,33 @@
 # Planning for alpha version
 
-🔹 A vehicle travels by wheel and pedals in synchronization with the VR
+🔹 A vehicle drives by wheel and pedals in synchronization with the VR headset.
 
-🔹 Synchronized traffic lights at intersection
+🔹 Synchronized traffic lights at intersections.
 
-🔹 Counter traffic that travels on the different roads and stops when the traffic light is red
+🔹 Automatic traffic that travels on the different roads and stops when the traffic light is red.
 
 🔹 Comment or disqualification when the user commits an offense (passes red / deviates from the path / collides with another vehicle)
 ***
 
-## Division of labor
+## Division of roles
 Mor's role:
-* Synchronized traffic lights at intersection
-* Counter traffic: with random selection,  at intersection, in which direction to turn, and stops when the traffic light is red
 * Finding a virtual city
+* Synchronized traffic lights at intersections.
+* Automatic traffic: 
+    1. Random car choosing.
+    2. Random selection of path in intersections.
+    3. Simulate real traffic on the road.
+    4. Stop at red light and drives in green light.
 
 Hallel's Role:
-* Synchronizing the computer to virtual reality glasses
-* Vehicle movement of the user,
-  and choosing a interior design for a vehicle
+* Synchronizing the computer with virtual reality glasses.
+* Vehicle movement of the user and choosing an interior design for a vehicle
 * Synchronize the simulation with the steering wheel and the pedals
 ***
 
 ## Product review summary
 Right now we have:
-* virtual city
-* Counter traffic: with random selection,  at intersection, in which direction to turn
-* Synchronizing the computer to virtual reality glasses
-* Vehicle movement of the user,
-  and choosing a interior design for a vehicle
+* virtual city.
+* Automatic traffic: Random selection of path in intersections.
+* Synchronizing the computer to virtual reality glasses.
+* Vehicle movement of the user and choosing a interior design for a vehicle

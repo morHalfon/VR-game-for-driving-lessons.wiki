@@ -5,3 +5,4 @@ Figure 1: Represents the objects and scripts currently in the project. He descri
 - In the charts for each of the objects the scripts that control his behavior.
 - The objects are marked with red squares and the scripts are in the azure ellipses.
 
+![Figure 1](https://github.com/morHalfon/VR-game-for-driving-lessons/blob/master/images/1.PNG)

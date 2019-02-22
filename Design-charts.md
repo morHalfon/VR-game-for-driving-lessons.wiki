@@ -13,3 +13,5 @@ In any situation encountered when driving a simulation, when the response is nor
 Of driving. When the response is not correct, the diagram refers to the "traffic offense" mode in which we will handle the project in a message to the user.
 ![Figure 3](https://github.com/morHalfon/VR-game-for-driving-lessons/blob/master/images/2.PNG)
 
+Figure 4: This is a flowchart of the TrinusVR application that we use to broadcast the game from your computer to your mobile phone. This chart describes the steps that must be taken to use the simulation application.
+![Figure 4](https://github.com/morHalfon/VR-game-for-driving-lessons/blob/master/images/3.PNG)

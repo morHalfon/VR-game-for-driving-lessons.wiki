@@ -6,3 +6,10 @@ Figure 1: Represents the objects and scripts currently in the project. He descri
 - The objects are marked with red squares and the scripts are in the azure ellipses.
 
 ![Figure 1](https://github.com/morHalfon/VR-game-for-driving-lessons/blob/master/images/1.PNG)
+
+Figure 3: This is a flowchart that describes what will happen in a simulation in specific situations.
+The initial situation is to start the simulation and then drive the vehicle, after every situation that happens in the simulation, such as arrival at the intersection, always return to the initial state of driving a vehicle.
+In any situation encountered when driving a simulation, when the response is normal we return to the situation
+Of driving. When the response is not correct, the diagram refers to the "traffic offense" mode in which we will handle the project in a message to the user.
+![Figure 3](https://github.com/morHalfon/VR-game-for-driving-lessons/blob/master/images/2.PNG)
+

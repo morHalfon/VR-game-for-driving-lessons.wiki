@@ -11,7 +11,9 @@ Figure 3: This is a flowchart that describes what will happen in a simulation in
 The initial situation is to start the simulation and then drive the vehicle, after every situation that happens in the simulation, such as arrival at the intersection, always return to the initial state of driving a vehicle.
 In any situation encountered when driving a simulation, when the response is normal we return to the situation
 Of driving. When the response is not correct, the diagram refers to the "traffic offense" mode in which we will handle the project in a message to the user.
+
 ![Figure 3](https://github.com/morHalfon/VR-game-for-driving-lessons/blob/master/images/2.PNG)
 
 Figure 4: This is a flowchart of the TrinusVR application that we use to broadcast the game from your computer to your mobile phone. This chart describes the steps that must be taken to use the simulation application.
+
 ![Figure 4](https://github.com/morHalfon/VR-game-for-driving-lessons/blob/master/images/3.PNG)

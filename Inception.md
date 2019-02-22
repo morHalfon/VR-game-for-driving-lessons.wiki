@@ -22,6 +22,7 @@ How to prevent: check for similar apps that may broadcast the game better.
 How to prevent: if a product is broken we can fix it in a lab. If it's synchronization we can try to fix the software.
 
 ### Software design specification:
+Our design charts to the project are described in the following [link](https://github.com/morHalfon/VR-game-for-driving-lessons/wiki/Design-charts)
 
 
 

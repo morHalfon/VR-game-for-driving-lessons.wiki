@@ -7,6 +7,10 @@ Figure 1: Represents the objects and scripts currently in the project. He descri
 
 ![Figure 1](https://github.com/morHalfon/VR-game-for-driving-lessons/blob/master/images/1.PNG)
 
+Figure 2: This is a diagram that describes a node from above. The intersection of 4 entrances at each entry will have an invisible barrier that will serve as an indication of the passage of a vehicle that uses the junction. In addition there are traffic lights that are identical to lights in opposite directions of traffic. You can see some of the tracks that exist within the intersection and the options available to the vehicle.
+
+![Figure 2](https://github.com/morHalfon/VR-game-for-driving-lessons/blob/master/images/Junction2.PNG)
+
 Figure 3: This is a flowchart that describes what will happen in a simulation in specific situations.
 The initial situation is to start the simulation and then drive the vehicle, after every situation that happens in the simulation, such as arrival at the intersection, always return to the initial state of driving a vehicle.
 In any situation encountered when driving a simulation, when the response is normal we return to the situation

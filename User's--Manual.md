@@ -60,8 +60,11 @@ To start the simulation press the "X button" (3)
 * To move the point of view - Move your head (if you are using VR), Or the mouse
 
 **Signals:**
+
 Press buttons 1 or 2 in the image
+
 buttons 1 - A left turn signal
+
 buttons 2 - A right turn signal
 
 To turn off the signal - Press the opposite signaling button

@@ -46,7 +46,7 @@ The project has the following modes:
 1. Start screen
 2. Time of simulation
 3. Menu screen
-4. Feedback screen
+4. Feedback and exit screen
 
 Explain what each title does in each situation:
 ### Start screen
@@ -74,4 +74,12 @@ For example, if you signaled left - and you want to stop the signal:
 Press the right signaling button or turn left.
 
 ###  Menu screen
+To continue the simulation - Press the "X button" (3)
+To the screen of feedback and exit -  Press the "Y button" (10)
+To restart -  Press the "LB right button" (6)
 
+###  feedback and exit screen
+To continue the simulation - Press the "X button" (3)
+To restart -  Press the "LB right button" (6)
+To exit -  Press the "LB left button" (4)
+Press buttons 1 or 2 in the image - To switch between messages, right or left respectively

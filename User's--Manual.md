@@ -35,4 +35,7 @@ Including how to connect the steering wheel to the table and computer
 
 
 ## Explanation of steering wheel buttons:
+
+In order that in the future the project will also work on additional steering wheels, even in the types that have fewer buttons than this steering wheel, We wanted to use as few buttons as possible in our project.
+
 ![steering buttons](https://github.com/morHalfon/VR-game-for-driving-lessons/blob/master/images/steering%20buttons.PNG)

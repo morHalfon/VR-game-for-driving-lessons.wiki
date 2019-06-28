@@ -23,3 +23,8 @@ Now you can start the simulation
 ### pay attention
 When moving the head right or left
 The perspective changes accordingly
+
+# The steering wheel
+The steering wheel we used is called "TMX Force Feedback"
+To install the steering wheel to the computer - use the following guide: [here](http://ts.thrustmaster.com/download/pub/webupdate/T500RS/TMX_Firmware_Update_Procedure_V7.pdf)
+(The project is currently working only with this steering wheel, later we will adapt it to all types of steering wheel)

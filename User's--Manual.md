@@ -4,7 +4,6 @@ To get started, make sure you have the following products:
 * steering wheel for computer
 * Pedals (acceleration and braking only)
 * Virtual reality glasses for the phone
-* A cable connecting the phone to the computer
 ***
 
 follow these steps:

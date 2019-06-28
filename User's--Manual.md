@@ -26,7 +26,6 @@ The perspective changes accordingly
 
 # The steering wheel
 The steering wheel we used is called "TMX Force Feedback"
-To install the steering wheel to the computer - use the following guide: [here]
-(http://ts.thrustmaster.com/download/pub/webupdate/T500RS/TMX_Firmware_Update_Procedure_V7.pdf)
+To install the steering wheel to the computer - use the following guide: [here](http://ts.thrustmaster.com/download/pub/webupdate/T500RS/TMX_Firmware_Update_Procedure_V7.pdf)
 
 (The project is currently working only with this steering wheel, later we will adapt it for all types of steering wheel)

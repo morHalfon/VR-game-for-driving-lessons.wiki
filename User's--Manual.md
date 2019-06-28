@@ -53,11 +53,11 @@ Explain what each title does in each situation:
 To start the simulation press the "X button" (3)
 
 ### Time of simulation
-To speed up - push the right pedal
-To slow down - push the left pedal
-To Reverse - Press the "X button" (3)
-To the menu screen -  Press the "LB left button" (4)
-To move the point of view - Move your head (if you are using VR), Or the mouse
+* To speed up - push the right pedal
+* To slow down - push the left pedal
+* To Reverse - Press the "X button" (3)
+* To the menu screen -  Press the "LB left button" (4)
+* To move the point of view - Move your head (if you are using VR), Or the mouse
 
 **Signals:**
 Press buttons 1 or 2 in the image

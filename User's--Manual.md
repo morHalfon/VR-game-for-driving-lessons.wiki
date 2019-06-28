@@ -30,4 +30,9 @@ To install the steering wheel to the computer - use the following guide: [here](
 
 (The project is currently working only with this steering wheel, later we will adapt it for all types of steering wheel)
 
+More explanations on the wheel, you will find [here](http://ts.thrustmaster.com/download/accessories/Manuals/TMX/TMX_Manual.pdf)
+Including how to connect the steering wheel to the table and computer
+
+
 ## Explanation of steering wheel buttons:
+![steering buttons](https://github.com/morHalfon/VR-game-for-driving-lessons/blob/master/images/steering%20buttons.PNG)

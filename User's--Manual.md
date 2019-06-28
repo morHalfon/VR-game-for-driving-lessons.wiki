@@ -38,4 +38,36 @@ Including how to connect the steering wheel to the table and computer
 
 In order that in the future the project will also work on additional steering wheels, even in the types that have fewer buttons than this steering wheel, We wanted to use as few buttons as possible in our project.
 
+For each button, I will write its name on the wheel and in brackets its number according to the image
+
 ![steering buttons](https://github.com/morHalfon/VR-game-for-driving-lessons/blob/master/images/steering%20buttons.PNG)
+
+The project has the following modes:
+1. Start screen
+2. Time of simulation
+3. Menu screen
+4. Feedback screen
+
+Explain what each title does in each situation:
+### Start screen
+To start the simulation press the "X button" (3)
+
+### Time of simulation
+To speed up - push the right pedal
+To slow down - push the left pedal
+To Reverse - Press the "X button" (3)
+To the menu screen -  Press the "LB left button" (4)
+To move the point of view - Move your head (if you are using VR), Or the mouse
+
+**Signals:**
+Press buttons 1 or 2 in the image
+buttons 1 - A left turn signal
+buttons 2 - A right turn signal
+
+To turn off the signal - Press the opposite signaling button
+or turn to the turn to which you signaled.
+
+For example, if you signaled left - and you want to stop the signal: 
+Press the right signaling button or turn left.
+
+

@@ -18,7 +18,7 @@ traffic vehicles when arriving a junction.
 traffic vehicles when exiting a junction.
 * StopLightsController - script that sets the traffic lights for the first time in the simulation.
 * TrafficLightController - script that switches the lights in the traffic lights.
-2. User car scripts folder.
+2. User car scripts folder.<br/>
 path to folder: DrivingLessons\Assets\Standard Assets\Vehicles\Car\Scripts
 * Blinking - sets the user's blinking option with sound and alerts.
 * CarController - controls the user's car. Moves the car according to wheel's angle, sets speed according <br/>
@@ -26,7 +26,7 @@ to pedals and find the violations of the user.
 * CarUserControl - gets the pedals input and pass it to CarController script.
 * Pause - controls the screens of the simulation. 
 * QueueMsg - script that creates a Queue of messages to the user and displays them.
-3. Speedometer scripts folder.
+3. Speedometer scripts folder.<br/>
 path to folder: DrivingLessons\Assets\Standard Assets\Vehicles\Car\Scripts\_SpeedoMeterAssets\_Scripts
 * PlayerScript - computes the user's car speed.
 * SpeedoMeterScript - displays the user's car speed on the speedometer.

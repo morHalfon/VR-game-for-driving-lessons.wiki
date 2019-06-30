@@ -26,3 +26,7 @@ to pedals and find the violations of the user.
 * CarUserControl - gets the pedals input and pass it to CarController script.
 * Pause - controls the screens of the simulation. 
 * QueueMsg - script that creates a Queue of messages to the user and displays them.
+3. Speedometer scripts folder.
+path to folder: DrivingLessons\Assets\Standard Assets\Vehicles\Car\Scripts\_SpeedoMeterAssets\_Scripts
+* PlayerScript - computes the user's car speed.
+* SpeedoMeterScript - displays the user's car speed on the speedometer.

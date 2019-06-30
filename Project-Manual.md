@@ -4,4 +4,21 @@ This page is to help understand the folders and files in the project.
 This is the main folder and contains the entire project.
 ### Assets folder: 
 contains all the scripts and graphics.
-* Scripts
+1. Scripts folder contains all the scripts of the automatic traffic vehicles and traffic lights.
+path to folder: DrivingLessons\Assets\scripts
+* Camera turn - script that controls the movement of the VR with the display.
+* CarsStarter - script that locates all the cars in random points in the city.
+* ControlCar - script that controls the automatic traffic vehicles. The script controls their speed,
+their path and deals with collisions with other vehicles.
+* CrossJunction - script that alerts when the user's car passing a red light.
+* EditorPath - script that draws the different paths for the automatic traffic vehicles.
+* JunctionEditor - script that contains all the junctions paths. Choose randomly the next path of the automatic
+traffic vehicles when arriving a junction.
+* PathsEditor - script that contains all the paths without junctions. Choose randomly the next path of the automatic
+traffic vehicles when exiting a junction.
+* StopLightsController - script that sets the traffic lights for the first time in the simulation.
+* TrafficLightController - script that switches the lights in the traffic lights.
+2. User car scripts folder.
+path to folder: DrivingLessons\Assets\Standard Assets\Vehicles\Car\Scripts
+Blinking - sets the user's blinking option with sound and alerts.
+
